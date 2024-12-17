@@ -1,7 +1,7 @@
-# NLog.Web.AspNetCore.Targets.Gelf
+# arplay
 Gelf4NLog is an [NLog] target implementation to push log messages to [GrayLog2]. It implements the [Gelf] specification and communicates with GrayLog server via UDP.
 
-[![NuGet version](https://badge.fury.io/nu/NLog.Web.AspNetCore.Targets.Gelf.svg)](https://badge.fury.io/nu/NLog.Web.AspNetCore.Targets.Gelf)
+[![NuGet version](https://badge.fury.io/nu/arplay.svg)](https://badge.fury.io/nu/arplay)
 
 ## History
 Code forked from https://github.com/2020Legal/NLog.Targets.Gelf which is a fork from https://github.com/akurdyukov/Gelf4NLog who forked the origonal code from https://github.com/seymen/Gelf4NLog
@@ -12,11 +12,11 @@ I transformed the project to .NET Core.
 Use Nuget:
 <!--- 
 ```
-$ dotnet add package NLog.Web.AspNetCore.Targets.Gelf
+$ dotnet add package arplay
 ```
 -->
 ```
-$ dotnet add package NLog.Web.AspNetCore.Targets.Gelf
+$ dotnet add package arplay
 ```
 ### Configuration
 Here is a sample nlog.config configuration file for graylog:
@@ -30,7 +30,7 @@ Here is a sample nlog.config configuration file for graylog:
       internalLogFile="c:\temp\internal-nlog.txt">
   <extensions>
     <add assembly="NLog.Web.AspNetCore"/>
-    <add assembly="NLog.Web.AspNetCore.Targets.Gelf"/>
+    <add assembly="arplay"/>
   </extensions>
   <targets>
     <target xsi:type="File" name="debugFile" filename="C:\@Logs\${shortdate}-${level}-${applicationName}.txt" layout="${longdate}|${level:upperCase=true}|${logger}|${aspnet-Request-Method}|url: ${aspnet-Request-Url}${aspnet-Request-QueryString}|${message}" concurrentWrites="false" />
