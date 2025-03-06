@@ -1,4 +1,4 @@
-# stunning
+# WALA
 Gelf4NLog is an [NLog] target implementation to push log messages to [GrayLog2]. It implements the [Gelf] specification and communicates with GrayLog server via UDP.
 
 [![NuGet version](https://badge.fury.io/nu/arplay.svg)](https://badge.fury.io/nu/arplay)
